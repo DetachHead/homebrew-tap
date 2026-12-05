@@ -1,11 +1,11 @@
 cask "rebased" do
-  version "1.1.24"
+  version "1.1.25"
 
   on_macos do
     arch arm: "-aarch64"
 
-    sha256 arm:   "ea07252eb43052c77caf1dae5431c30ddf8e838fe8091a806a0e3747905e0e5a",
-           intel: "c68ec26f9aac1564ce6c2311f40e0ee531453ac8841f768cbeee191d81f2029c"
+    sha256 arm:   "88cec671c15db97dc000fa60aa2cf879d3dd4aa371b2d7f2eadb1085dd2df4e2",
+           intel: "464514aa0c3ee8d90a55b8305bae251b91c1f5d0948712321a9303a0719e1bc0"
 
     url "https://github.com/DetachHead/rebased/releases/download/#{version}/rebased#{arch}.dmg"
   end
